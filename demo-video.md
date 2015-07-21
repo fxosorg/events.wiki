@@ -1,0 +1,56 @@
+## デモビデオリンク集
+
+### Firefox OS 2.5~ (Ignite/Spark)
+Experimental New Version of Firefox_OS
+https://www.youtube.com/watch?v=kv2uJUKscu0
+
+Pinning the Web - Prototoype
+https://www.youtube.com/watch?v=FiLnRoRjD5k
+
+Multi-screen on FXOS
+https://www.youtube.com/watch?v=A9QbW-paPZo
+
+Firefox OS - Smart Solutions for Any Screen Size
+https://www.youtube.com/watch?v=5cLnLM0egCY
+
+### Firefox OS NFC
+First NFC payment with FirefoxOS Flame device
+https://www.youtube.com/watch?v=jzUs4KKx-KI
+
+Firefox OS + NFC Bike Commuting App
+https://www.youtube.com/watch?v=3BVZYcQ-TYA
+
+### Firefox OS Tablet
+Firefox OS v3.0 Walkthrough on Flatfish (Foxconn InFocus Tab)
+https://www.youtube.com/watch?v=PbpadQ9cz5o
+
+### Firefox OS others
+Battery Harness Testing Demo
+https://www.youtube.com/watch?v=VS4txBGBoCo
+
+### Firefox OS リリース記念ビデオなど
+Comercial Firefox OS Movistar Chileno
+https://www.youtube.com/watch?v=PsuE80zW4w4
+
+T-Mobile Firefox OS Launch in Poland
+https://www.youtube.com/watch?v=GrPwHctiEIU
+
+Grameenphone launches Firefox smartphone
+https://www.youtube.com/watch?v=mgPAh0J_FOE
+
+### Web Technologies
+FoxEye Demo
+https://www.youtube.com/watch?v=prybkXsTGXY
+
+Web VR on Firefox OS demo at Whistler work week of mozilla
+https://www.youtube.com/watch?v=xYytHUTYGSY
+
+Web VR on Firefox OS demo at Whistler work week of mozilla.
+https://www.youtube.com/watch?v=78fKumlqook
+
+Dungeon Defenders Eternity Cross Platform Trailer
+https://www.youtube.com/watch?v=6TfVLmEG7kQ
+
+### Firefox
+Welcome to Firefox
+https://www.youtube.com/watch?v=tRlmP6xWdw0
