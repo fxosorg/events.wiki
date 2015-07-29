@@ -3,6 +3,8 @@
 ### Firefox OS 2.5~ (Ignite/Spark)
 * [Experimental New Version of Firefox_OS](https://www.youtube.com/watch?v=kv2uJUKscu0)
 * [Pinning the Web - Prototoype](https://www.youtube.com/watch?v=FiLnRoRjD5k)
+  * [Pin a contact](https://www.youtube.com/watch?v=uHwFMpw8JW8)
+* [Contacts: multiple views based on same service](https://www.youtube.com/watch?v=GNbi-LexCHs)
 * [Multi-screen on FXOS](https://www.youtube.com/watch?v=A9QbW-paPZo)
 * [Firefox OS - Smart Solutions for Any Screen Size](https://www.youtube.com/watch?v=5cLnLM0egCY)
 
