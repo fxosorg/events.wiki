@@ -21,9 +21,10 @@
 
 ### Firefox OS Paris WW
 * [nga: sync](https://www.youtube.com/watch?v=BEYgx5chun0)
+* [NGA: contacts](https://vimeo.com/135886064)
+* [NGA: sms](https://vimeo.com/135908141)
 * [NGA: prerender and navigation](https://www.youtube.com/watch?v=VmtCzIO7edc)
 * [NGA: memory](https://vimeo.com/135888453)
-* [NGA: sms](https://vimeo.com/135908141)
 * [NGA: fastlist](https://vimeo.com/135900036)
 
 ### Firefox OS リリース記念ビデオなど
