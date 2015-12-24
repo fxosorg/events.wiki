@@ -40,3 +40,7 @@
 
 ### Firefox
 * [Welcome to Firefox](https://www.youtube.com/watch?v=tRlmP6xWdw0)
+* [What's new in Firefox? (2015/11)](https://www.youtube.com/watch?v=qxrVsN9kkog)
+
+### Mozilla いろいろ
+* [The Hidden Business of the Internet](https://www.youtube.com/watch?v=7LcUOEP7Brc)
