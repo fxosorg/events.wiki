@@ -18,6 +18,7 @@
 ### Firefox OS others
 * [Physical Web on Firefox OS](https://www.youtube.com/watch?v=DynTYekCsJo)
 * [Battery Harness Testing Demo](https://www.youtube.com/watch?v=VS4txBGBoCo)
+* [Firefox OS - The Next Chapter](https://www.youtube.com/watch?v=0KtOp5IFW38)
 
 ### Firefox OS Paris WW
 * [nga: sync](https://www.youtube.com/watch?v=BEYgx5chun0)
