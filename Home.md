@@ -25,6 +25,7 @@ note: 展示用に借りた場合は次の点に注意
 ブラウザ内からアクセスしても良いが、Firefox OS TV の App Discovery に登録されているサプリやサービスに自動リダイレクトするだけのパッケージアプリを作ってインストールすると良い感じになります。
 
 * Captain Roger 2 http://rogers2.enclavegames.com/tv/
+* Kicker http://cetv.kicker.de/
 * Digital Trends http://tv.digitaltrends.com/firefoxos.htm
 * Fit You http://fityou.fawesome.tv/?iptv=true
 * Health Smart http://healthsmart.fawesome.tv/?iptv=true
