@@ -8,6 +8,7 @@ CHIRIMEN についての情報は MDN の CHRIMEN ページを参照
   * http://fabble.cc/chirimenedu/chirimenhelloworld
   * http://fabble.cc/chirimenedu/chirimenhelloworldedu
 * [Fabble - CHIRIMEN](http://fabble.cc/search?q=CHIRIMEN)
+* https://github.com/MozOpenHard/examples
 
 関連リポジトリ
 * MozOpenHard
