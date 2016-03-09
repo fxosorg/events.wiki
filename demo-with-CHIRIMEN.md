@@ -4,6 +4,9 @@ CHIRIMEN についての情報は MDN の CHRIMEN ページを参照
   * [クイックスタートガイド](https://developer.mozilla.org/Firefox_OS/Board_guide/CHIRIMEN/Quick_start_guide)
 
 既存の使用例
+* [Fablle - ChirimenEdu](http://fabble.cc/chirimenedu)
+  * http://fabble.cc/chirimenedu/chirimenhelloworld
+  * http://fabble.cc/chirimenedu/chirimenhelloworldedu
 * [Fabble - CHIRIMEN](http://fabble.cc/search?q=CHIRIMEN)
 
 関連リポジトリ
