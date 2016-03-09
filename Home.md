@@ -11,3 +11,4 @@
 ### イベントや展示のためのメモ
 
 * [VIERA (Firefox OS TV) を展示する場合](demo-with-VIERA)
+* [CHIRIMEN を展示する場合](demo-with-CHIRIMEN)
