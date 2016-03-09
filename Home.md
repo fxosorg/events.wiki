@@ -1,4 +1,4 @@
-## Firefox OS コミュニティでのイベント開催準備用 Wiki
+## Firefox コミュニティでのイベント開催準備用 Wiki
 
 * イベントの開催や参加が決まったら [Issues](https://github.com/fxosorg/events/issues) にタスクとか登録して進めていきましょう。
   * 特定のイベントに依存しない形のメモについてはこの Wiki に書き残す
