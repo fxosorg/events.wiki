@@ -1,5 +1,5 @@
-CHIRIMEN についての情報は MDN の CHRIMEN ページを参照
-* [MDN - CHIRIMEN](https://developer.mozilla.org/Firefox_OS/Board_guide/CHIRIMEN)
+CHIRIMEN についての情報は CHRIMEN Open Hardware 公式ページを参照
+* [CHIRIMEN](https://chirimen.org/)
   * [B2G OS Image](https://github.com/chirimen-oh/release/releases)
   * [クイックスタートガイド](https://chirimen.org/docs/ja/quickStart.html)
 
